@@ -1,0 +1,48 @@
+{
+ "as_of": "2026-12-08T14:35:09.999Z",
+ "eth_tvl_by_slug": {
+  "aave-v3": 10759102337.427803,
+  "morpho-blue": 3737197570.5282035,
+  "sparklend": 2654462194.2686887,
+  "spark-liquidity-layer": 1377041561.2152393,
+  "spark-savings": 787470075.0169073,
+  "uniswap-v3": 596474425.8652967,
+  "compound-v3": 887697973.0479897,
+  "uniswap-v4": 616507797.672792,
+  "curve-dex": 849520576.4554108,
+  "aave-v4": 677028376.945148,
+  "rocket-pool": 690816605.7452471,
+  "uniswap-v2": 493811479.12237495,
+  "fluid-lending": 328762412.5235806,
+  "euler-v2": 29368208.130930126,
+  "mellow-core": 155485553.45798475,
+  "fluid-dex": 132182583.84382041,
+  "fluid-lite": 126083282.9007332,
+  "yearn-finance": 111200757.983493,
+  "liquity-v1": 100018825.54757309,
+  "curve-llamalend": 82914073.4075068,
+  "aave-v2": 56340288.28157781,
+  "compound-v2": 64958119.328775726,
+  "liquity-v2": 44554180.201220304,
+  "gearbox": 12627527.398215808,
+  "balancer-v2": 8785654.688597787,
+  "mellow-restaking": 8582651.009006366,
+  "balancer-v3": 1701276.1259002362,
+  "0x": null,
+  "cowswap": null,
+  "matcha": null,
+  "1inch": null,
+  "lido": null,
+  "pendle": null
+ },
+ "volume_by_name": {
+  "CoWSwap": {
+   "h24": 149807319,
+   "d30": 5683363462
+  },
+  "0x Aggregator": {
+   "h24": 124630209,
+   "d30": 3181113216
+  }
+ }
+}
