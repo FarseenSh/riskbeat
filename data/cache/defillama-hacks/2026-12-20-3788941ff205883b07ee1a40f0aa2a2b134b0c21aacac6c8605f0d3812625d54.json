@@ -1,6 +1,6 @@
 {
  "feed_key": "defillama-hacks",
- "fetched_at": "2026-11-19T11:47:39.908Z",
+ "fetched_at": "2026-12-20T09:29:43.559Z",
  "source": "https://api.llama.fi/hacks",
  "ok": true,
  "data": {
@@ -22,7 +22,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -53,7 +53,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -85,7 +85,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -149,11 +149,11 @@
      }
     ],
     "matched_by": [
-     "defillama-id",
-     "name-pattern"
+     "name-pattern",
+     "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -175,7 +175,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -216,7 +216,7 @@
      "name-pattern"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -271,11 +271,11 @@
      }
     ],
     "matched_by": [
-     "name-pattern",
-     "defillama-id"
+     "defillama-id",
+     "name-pattern"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -297,7 +297,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -305,6 +305,15 @@
    {
     "feed_key": "defillama-hacks",
     "events": [
+     {
+      "date": "2026-11-19",
+      "amount_usd": 1600000,
+      "name": "Fluidkey",
+      "technique": "Database Breach",
+      "classification": "Frontend & Infrastructure",
+      "returned_funds": null,
+      "source_url": null
+     },
      {
       "date": "2026-05-31",
       "amount_usd": 215000,
@@ -316,10 +325,11 @@
      }
     ],
     "matched_by": [
-     "defillama-id"
+     "defillama-id",
+     "name-pattern"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -329,7 +339,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -339,7 +349,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -349,7 +359,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -359,7 +369,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -381,7 +391,7 @@
      "name-pattern"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -391,7 +401,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -401,7 +411,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -423,7 +433,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -433,7 +443,7 @@
     "events": [],
     "matched_by": [],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -461,11 +471,11 @@
      }
     ],
     "matched_by": [
-     "name-pattern",
-     "defillama-id"
+     "defillama-id",
+     "name-pattern"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ],
@@ -514,7 +524,7 @@
      "defillama-id"
     ],
     "source_url": "https://defillama.com/hacks",
-    "fetched_at": "2026-11-19T11:47:39.908Z",
+    "fetched_at": "2026-12-20T09:29:43.559Z",
     "provenance": "feed"
    }
   ]
