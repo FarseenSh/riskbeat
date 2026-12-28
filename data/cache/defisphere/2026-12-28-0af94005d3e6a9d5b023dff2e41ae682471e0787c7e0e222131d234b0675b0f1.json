@@ -1,6 +1,6 @@
 {
  "feed_key": "defisphere",
- "fetched_at": "2026-11-27T12:34:49.155Z",
+ "fetched_at": "2026-12-28T11:42:24.865Z",
  "source": "https://sphere.data.blockanalitica.com/markets/",
  "ok": true,
  "data": {
@@ -21,9 +21,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "USDC",
       "collateral_symbol": null,
-      "collateral_risk_score": 40.993802,
-      "liquidity_risk_score": 18.487072,
-      "total_supply_usd": 4173093935.5340686
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 10.808386,
+      "total_supply_usd": 2818337087.446707
      },
      {
       "pool_id": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
@@ -31,9 +31,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "USDT",
       "collateral_symbol": null,
-      "collateral_risk_score": 67.148738,
-      "liquidity_risk_score": 20.144607,
-      "total_supply_usd": 3036849928.1521754
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 5.838419,
+      "total_supply_usd": 2462116080.5400023
      },
      {
       "pool_id": "0x4f5923fc5fd4a93352581b38b7cd26943012decf",
@@ -41,9 +41,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "USDe",
       "collateral_symbol": null,
-      "collateral_risk_score": 0.004715,
-      "liquidity_risk_score": 0.307506,
-      "total_supply_usd": 1048757465.5802504
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 0.160402,
+      "total_supply_usd": 594855104.1273286
      },
      {
       "pool_id": "0x4579a27af00a62c0eb156349f31b345c08386419",
@@ -51,19 +51,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "sUSDe",
       "collateral_symbol": null,
-      "collateral_risk_score": 0,
+      "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 285791130.8720627
-     },
-     {
-      "pool_id": "0xe3190143eb552456f88464662f0c0c4ac67a77eb",
-      "name": "RLUSD",
-      "sphere_protocol": "aave_v3_horizon",
-      "underlying_symbol": "RLUSD",
-      "collateral_symbol": null,
-      "collateral_risk_score": 35.595945,
-      "liquidity_risk_score": 11.474811,
-      "total_supply_usd": 159667808.50259706
+      "total_supply_usd": 270136194.0449108
      },
      {
       "pool_id": "0x00907f9921424583e7ffbfedf84f92b7b2be4977",
@@ -71,9 +61,19 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "GHO",
       "collateral_symbol": null,
-      "collateral_risk_score": 7.611145,
-      "liquidity_risk_score": 15.388941,
-      "total_supply_usd": 135132723.57648107
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 14.377712,
+      "total_supply_usd": 135155608.6398743
+     },
+     {
+      "pool_id": "0xe3190143eb552456f88464662f0c0c4ac67a77eb",
+      "name": "RLUSD",
+      "sphere_protocol": "aave_v3_horizon",
+      "underlying_symbol": "RLUSD",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 13.097728,
+      "total_supply_usd": 134431721.7905971
      },
      {
       "pool_id": "0x018008bfb33d285247a21d44e50697654f754e63",
@@ -81,9 +81,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "DAI",
       "collateral_symbol": null,
-      "collateral_risk_score": 3.060838,
-      "liquidity_risk_score": 19.404954,
-      "total_supply_usd": 123898628.23413868
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 7.839552,
+      "total_supply_usd": 115508065.71494563
      },
      {
       "pool_id": "0x24ab03a9a5bc2c49e5523e8d915a3536ac38b91d",
@@ -91,29 +91,9 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "syrupUSDT",
       "collateral_symbol": null,
-      "collateral_risk_score": 0,
+      "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 103794907.2338442
-     },
-     {
-      "pool_id": "0x946281a2d0dd6e650d08f74833323d66ae4c8b12",
-      "name": "GHO",
-      "sphere_protocol": "aave_v3_horizon",
-      "underlying_symbol": "GHO",
-      "collateral_symbol": null,
-      "collateral_risk_score": 0,
-      "liquidity_risk_score": 6.023056,
-      "total_supply_usd": 60140586.32743568
-     },
-     {
-      "pool_id": "0x18efe565a5373f430e2f809b97de30335b3ad96a",
-      "name": "GHO",
-      "sphere_protocol": "aave_v3_prime",
-      "underlying_symbol": "GHO",
-      "collateral_symbol": null,
-      "collateral_risk_score": 0.604977,
-      "liquidity_risk_score": 13.851651,
-      "total_supply_usd": 52529336.95666043
+      "total_supply_usd": 104260340.7
      },
      {
       "pool_id": "0xaa6e91c82942aeae040303bf96c15a6dbcb82ca0",
@@ -121,9 +101,29 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "EURC",
       "collateral_symbol": null,
-      "collateral_risk_score": 47.648649,
-      "liquidity_risk_score": 7.986007,
-      "total_supply_usd": 43585877.214014284
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 7.586337,
+      "total_supply_usd": 40595629.007881634
+     },
+     {
+      "pool_id": "0x946281a2d0dd6e650d08f74833323d66ae4c8b12",
+      "name": "GHO",
+      "sphere_protocol": "aave_v3_horizon",
+      "underlying_symbol": "GHO",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 9.988711,
+      "total_supply_usd": 36177140.224441834
+     },
+     {
+      "pool_id": "0x18efe565a5373f430e2f809b97de30335b3ad96a",
+      "name": "GHO",
+      "sphere_protocol": "aave_v3_prime",
+      "underlying_symbol": "GHO",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 5.287502,
+      "total_supply_usd": 20982535.703335587
      },
      {
       "pool_id": "0xec4ef66d4fceeba34abb4de69db391bc5476ccc8",
@@ -131,14 +131,14 @@
       "sphere_protocol": "aave_v3_core",
       "underlying_symbol": "USDtb",
       "collateral_symbol": null,
-      "collateral_risk_score": 45.064387,
-      "liquidity_risk_score": 13.36218,
-      "total_supply_usd": 11248226.632040268
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 14.164426,
+      "total_supply_usd": 10443372.490335379
      }
     ],
     "market_count_total": 19,
     "source_url": "https://sphere.blockanalitica.com",
-    "fetched_at": "2026-11-27T12:34:49.155Z",
+    "fetched_at": "2026-12-28T11:42:24.865Z",
     "provenance": "feed"
    }
   ],
@@ -156,9 +156,9 @@
       "sphere_protocol": "compound_v3",
       "underlying_symbol": "USDC",
       "collateral_symbol": null,
-      "collateral_risk_score": 71.454559,
-      "liquidity_risk_score": 24.378684,
-      "total_supply_usd": 357299139.3355376
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 7.743972,
+      "total_supply_usd": 278808686.77679217
      },
      {
       "pool_id": "0x3afdc9bca9213a35503b077a6072f3d0d5ab0840",
@@ -166,9 +166,19 @@
       "sphere_protocol": "compound_v3",
       "underlying_symbol": "USDT",
       "collateral_symbol": null,
-      "collateral_risk_score": 34.159635,
-      "liquidity_risk_score": 26.80914,
-      "total_supply_usd": 152449274.37694377
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 7.821245,
+      "total_supply_usd": 145153503.43537238
+     },
+     {
+      "pool_id": "0x207158a267cbd2598bb3d611d8cbdee2709f2f8c",
+      "name": "USDC Institutional",
+      "sphere_protocol": "compound_v3",
+      "underlying_symbol": "USDC",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 9.416983,
+      "total_supply_usd": 30224852.645612977
      },
      {
       "pool_id": "0x5d409e56d886231adaf00c8775665ad0f9897b56",
@@ -176,14 +186,14 @@
       "sphere_protocol": "compound_v3",
       "underlying_symbol": "USDS",
       "collateral_symbol": null,
-      "collateral_risk_score": 22.808287,
-      "liquidity_risk_score": 50.35886,
-      "total_supply_usd": 1583683.1897685088
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 6.009798,
+      "total_supply_usd": 1180555.3610777487
      }
     ],
-    "market_count_total": 3,
+    "market_count_total": 4,
     "source_url": "https://sphere.blockanalitica.com",
-    "fetched_at": "2026-11-27T12:34:49.155Z",
+    "fetched_at": "2026-12-28T11:42:24.865Z",
     "provenance": "feed"
    }
   ],
@@ -201,24 +211,24 @@
     ],
     "markets": [
      {
-      "pool_id": "0x5721cbbd64fc7ae3ef44a0a3f9a790a9264cf9bf",
-      "name": "WETH/BOLD",
-      "sphere_protocol": "liquity_v2",
-      "underlying_symbol": "BOLD",
-      "collateral_symbol": "WETH",
-      "collateral_risk_score": 97.831257,
-      "liquidity_risk_score": 22.313936,
-      "total_supply_usd": 6942821.739735166
-     },
-     {
       "pool_id": "0x9502b7c397e9aa22fe9db7ef7daf21cd2aebe56b",
       "name": "wstETH/BOLD",
       "sphere_protocol": "liquity_v2",
       "underlying_symbol": "BOLD",
       "collateral_symbol": "wstETH",
-      "collateral_risk_score": 75.526784,
-      "liquidity_risk_score": 19.122728,
-      "total_supply_usd": 6158604.091817671
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 34.567099,
+      "total_supply_usd": 4680777.736472293
+     },
+     {
+      "pool_id": "0x5721cbbd64fc7ae3ef44a0a3f9a790a9264cf9bf",
+      "name": "WETH/BOLD",
+      "sphere_protocol": "liquity_v2",
+      "underlying_symbol": "BOLD",
+      "collateral_symbol": "WETH",
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 33.468328,
+      "total_supply_usd": 4632737.257869331
      },
      {
       "pool_id": "0xd442e41019b7f5c4dd78f50dc03726c446148695",
@@ -226,9 +236,19 @@
       "sphere_protocol": "liquity_v2",
       "underlying_symbol": "BOLD",
       "collateral_symbol": "rETH",
-      "collateral_risk_score": 17.572123,
+      "collateral_risk_score": null,
       "liquidity_risk_score": 100,
-      "total_supply_usd": 1581727.7932262372
+      "total_supply_usd": 3376137.027816966
+     },
+     {
+      "pool_id": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+      "name": "WETH/BOLD",
+      "sphere_protocol": "liquity_v2",
+      "underlying_symbol": "BOLD",
+      "collateral_symbol": "WETH",
+      "collateral_risk_score": null,
+      "liquidity_risk_score": null,
+      "total_supply_usd": null
      },
      {
       "pool_id": "0xa2895d6a3bf110561dfe4b71ca539d84e1928b22",
@@ -249,21 +269,11 @@
       "collateral_risk_score": null,
       "liquidity_risk_score": null,
       "total_supply_usd": null
-     },
-     {
-      "pool_id": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
-      "name": "WETH/BOLD",
-      "sphere_protocol": "liquity_v2",
-      "underlying_symbol": "BOLD",
-      "collateral_symbol": "WETH",
-      "collateral_risk_score": null,
-      "liquidity_risk_score": null,
-      "total_supply_usd": null
      }
     ],
     "market_count_total": 6,
     "source_url": "https://sphere.blockanalitica.com",
-    "fetched_at": "2026-11-27T12:34:49.155Z",
+    "fetched_at": "2026-12-28T11:42:24.865Z",
     "provenance": "feed"
    }
   ],
@@ -283,7 +293,7 @@
       "collateral_symbol": null,
       "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 500011360.4642761
+      "total_supply_usd": 499977960.7231193
      },
      {
       "pool_id": "0xb576765fb15505433af24fee2c0325895c559fb2",
@@ -293,7 +303,7 @@
       "collateral_symbol": null,
       "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 363031377.191644
+      "total_supply_usd": 345929292.09990644
      },
      {
       "pool_id": "0x6dc58a0fdfc8d694e571dc59b9a52eeea780e6bf",
@@ -303,7 +313,7 @@
       "collateral_symbol": null,
       "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 336908571.6557695
+      "total_supply_usd": 278332964.8789742
      },
      {
       "pool_id": "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64",
@@ -311,39 +321,69 @@
       "sphere_protocol": "morpho",
       "underlying_symbol": "USDC",
       "collateral_symbol": "cbBTC",
-      "collateral_risk_score": 4.705722,
-      "liquidity_risk_score": 16.732749,
-      "total_supply_usd": 226515968.3830019
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 19.31568,
+      "total_supply_usd": 244579812.42011034
      },
      {
-      "pool_id": "0x19b3cd7032b8c062e8d44eacad661a0970dd8c55",
-      "name": "Sentora PYUSD",
+      "pool_id": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
+      "name": "Steakhouse Prime EURCV",
       "sphere_protocol": "morpho",
-      "underlying_symbol": "PYUSD",
+      "underlying_symbol": "EURCV",
       "collateral_symbol": null,
       "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 223006305.144119
+      "total_supply_usd": 165264238.86085284
      },
      {
-      "pool_id": "0x15bb2a6af0c909eed19fb1f2ceeead34ecbdcba626de752c6b09389ee14eec32",
-      "name": "kBTC/RLUSD 86%",
+      "pool_id": "0xe51f9aaad25d0e755429cf77076b3c2d37cb1228ed81f8a5482f2102c220eef5",
+      "name": "kBTC/PYUSD 86%",
       "sphere_protocol": "morpho",
-      "underlying_symbol": "RLUSD",
+      "underlying_symbol": "PYUSD",
       "collateral_symbol": "kBTC",
       "collateral_risk_score": null,
-      "liquidity_risk_score": 44.891099,
-      "total_supply_usd": 159086596.78008685
+      "liquidity_risk_score": 64.003441,
+      "total_supply_usd": 138028609.05907494
      },
      {
-      "pool_id": "0x1e9d614631a7df0ec07fb05b2c8cb2491575fd1a63a33bf187a6afb295a4fc64",
-      "name": "PT-reUSD-10DEC2026/USDC 91%",
+      "pool_id": "0xe7e9694b754c4d4f7e21faf7223f6fa71abaeb10296a4c43a54a7977149687d2",
+      "name": "wstETH/USDT 86%",
+      "sphere_protocol": "morpho",
+      "underlying_symbol": "USDT",
+      "collateral_symbol": "wstETH",
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 18.240647,
+      "total_supply_usd": 115468286.99013396
+     },
+     {
+      "pool_id": "0xbeef088055857739c12cd3765f20b7679def0f51",
+      "name": "Steakhouse Prime USDC",
       "sphere_protocol": "morpho",
       "underlying_symbol": "USDC",
-      "collateral_symbol": "PT-reUSD-10DEC2026",
+      "collateral_symbol": null,
       "collateral_risk_score": null,
-      "liquidity_risk_score": 23.465584,
-      "total_supply_usd": 135275533.93373263
+      "liquidity_risk_score": 0,
+      "total_supply_usd": 106090397.78364313
+     },
+     {
+      "pool_id": "0x8c106eedad96553e64287a5a6839c3cc78afa3d0",
+      "name": "Gauntlet USDC Prime",
+      "sphere_protocol": "morpho",
+      "underlying_symbol": "USDC",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 0,
+      "total_supply_usd": 86527909.3711119
+     },
+     {
+      "pool_id": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
+      "name": "WBTC/USDC 86%",
+      "sphere_protocol": "morpho",
+      "underlying_symbol": "USDC",
+      "collateral_symbol": "WBTC",
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 20.406787,
+      "total_supply_usd": 85443040.93131557
      },
      {
       "pool_id": "0xc21b08c16458202593d4d9b26b9984ee67b38bbd",
@@ -353,52 +393,22 @@
       "collateral_symbol": null,
       "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 131707716.599846
+      "total_supply_usd": 70927388.53537422
      },
      {
-      "pool_id": "0x41c41d0c9aadbf4751f5ee215ed5a16954a4b34e1b70fca5393d4b08858fa3fa",
-      "name": "PRIME/PYUSD 86%",
+      "pool_id": "0xb4977179610abfecfc8b76255a002c16b33f46d077beb86e5911e1fe9ee6e512",
+      "name": "PST/PYUSD 86%",
       "sphere_protocol": "morpho",
       "underlying_symbol": "PYUSD",
-      "collateral_symbol": "PRIME",
+      "collateral_symbol": "PST",
       "collateral_risk_score": null,
-      "liquidity_risk_score": 54.381603,
-      "total_supply_usd": 129069218.20959918
-     },
-     {
-      "pool_id": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
-      "name": "WBTC/USDC 86%",
-      "sphere_protocol": "morpho",
-      "underlying_symbol": "USDC",
-      "collateral_symbol": "WBTC",
-      "collateral_risk_score": 9.010775,
-      "liquidity_risk_score": 16.771359,
-      "total_supply_usd": 128977451.88583025
-     },
-     {
-      "pool_id": "0xe51f9aaad25d0e755429cf77076b3c2d37cb1228ed81f8a5482f2102c220eef5",
-      "name": "kBTC/PYUSD 86%",
-      "sphere_protocol": "morpho",
-      "underlying_symbol": "PYUSD",
-      "collateral_symbol": "kBTC",
-      "collateral_risk_score": null,
-      "liquidity_risk_score": 57.369011,
-      "total_supply_usd": 119353462.689551
-     },
-     {
-      "pool_id": "0xe7e9694b754c4d4f7e21faf7223f6fa71abaeb10296a4c43a54a7977149687d2",
-      "name": "wstETH/USDT 86%",
-      "sphere_protocol": "morpho",
-      "underlying_symbol": "USDT",
-      "collateral_symbol": "wstETH",
-      "collateral_risk_score": 5.241586,
-      "liquidity_risk_score": 22.899957,
-      "total_supply_usd": 117649938.43259555
+      "liquidity_risk_score": 49.493809,
+      "total_supply_usd": 70769881.24272507
      }
     ],
-    "market_count_total": 191,
+    "market_count_total": 183,
     "source_url": "https://sphere.blockanalitica.com",
-    "fetched_at": "2026-11-27T12:34:49.155Z",
+    "fetched_at": "2026-12-28T11:42:24.865Z",
     "provenance": "feed"
    }
   ],
@@ -418,19 +428,9 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "USDS",
       "collateral_symbol": null,
-      "collateral_risk_score": 83.944897,
-      "liquidity_risk_score": 14.703637,
-      "total_supply_usd": 627645926.9393774
-     },
-     {
-      "pool_id": "0xe7df13b8e3d6740fe17cbe928c7334243d86c92f",
-      "name": "USDT",
-      "sphere_protocol": "sparklend",
-      "underlying_symbol": "USDT",
-      "collateral_symbol": null,
-      "collateral_risk_score": 57.596663,
-      "liquidity_risk_score": 65.578116,
-      "total_supply_usd": 305016325.97707695
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 14.505732,
+      "total_supply_usd": 560158827.7814806
      },
      {
       "pool_id": "0x4dedf26112b3ec8ec46e7e31ea5e123490b05b8b",
@@ -438,9 +438,19 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "DAI",
       "collateral_symbol": null,
-      "collateral_risk_score": 6.631305,
-      "liquidity_risk_score": 14.35748,
-      "total_supply_usd": 257641054.86901483
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 14.281942,
+      "total_supply_usd": 278842957.28826827
+     },
+     {
+      "pool_id": "0xe7df13b8e3d6740fe17cbe928c7334243d86c92f",
+      "name": "USDT",
+      "sphere_protocol": "sparklend",
+      "underlying_symbol": "USDT",
+      "collateral_symbol": null,
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 62.984293,
+      "total_supply_usd": 266935892.3859886
      },
      {
       "pool_id": "0x779224df1c756b4edd899854f32a53e8c2b2ce5d",
@@ -448,9 +458,9 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "PYUSD",
       "collateral_symbol": null,
-      "collateral_risk_score": 83.391645,
-      "liquidity_risk_score": 8.390921,
-      "total_supply_usd": 100000271.41473605
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 7.998915,
+      "total_supply_usd": 100001834.78804776
      },
      {
       "pool_id": "0x377c3bd93f2a2984e1e7be6a5c22c525ed4a4815",
@@ -458,9 +468,9 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "USDC",
       "collateral_symbol": null,
-      "collateral_risk_score": 5.735435,
-      "liquidity_risk_score": 47.784466,
-      "total_supply_usd": 33535842.48109358
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 51.126914,
+      "total_supply_usd": 22417676.955034275
      },
      {
       "pool_id": "0x59275fb72c8004f44ba44432e25082932fd677f1",
@@ -468,9 +478,9 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "RLUSD",
       "collateral_symbol": null,
-      "collateral_risk_score": 52.399184,
-      "liquidity_risk_score": 13.800197,
-      "total_supply_usd": 30000666.41098815
+      "collateral_risk_score": null,
+      "liquidity_risk_score": 6.509038,
+      "total_supply_usd": 15001023.781792227
      },
      {
       "pool_id": "0x6715bc100a183cc65502f05845b589c1919ca3d3",
@@ -478,14 +488,14 @@
       "sphere_protocol": "sparklend",
       "underlying_symbol": "sUSDS",
       "collateral_symbol": null,
-      "collateral_risk_score": 0,
+      "collateral_risk_score": null,
       "liquidity_risk_score": 0,
-      "total_supply_usd": 3329175.7585627264
+      "total_supply_usd": 2725203.389830932
      }
     ],
     "market_count_total": 7,
     "source_url": "https://sphere.blockanalitica.com",
-    "fetched_at": "2026-11-27T12:34:49.155Z",
+    "fetched_at": "2026-12-28T11:42:24.865Z",
     "provenance": "feed"
    }
   ],
